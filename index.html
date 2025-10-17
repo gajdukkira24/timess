@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Два таймери</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <h1>Завдання з таймерами </h1>
+
+  <!-- === Завдання 1 === -->
+  <section>
+    <h2>Завдання 1: Таймер на годину</h2>
+    <p>Таймер від 1 години, сповіщає коли залишилось менше половини часу.</p>
+    <h3 id="timer1">01:00</h3>
+    <p class="alert" id="alert1"></p>
+    <button onclick="startTimer1()">Запустити таймер 1</button>
+  </section>
+
+  <!-- === Завдання 2 === -->
+  <section>
+    <h2>Завдання 2: Таймер на 30 секунд</h2>
+    <p>Таймер зменшується щомілісекунди. Після 10 секунд — анімація, після 0 — кнопка знову активна.</p>
+    <h3 id="timer2">30.000</h3>
+    <div id="animationBox"></div>
+    <button id="startBtn" onclick="startTimer2()">Запустити таймер 2</button>
+  </section>
+
+
+ <script src="./js.js"></script>
+</body>
+</html>
